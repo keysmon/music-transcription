@@ -1,0 +1,3 @@
+interface:
+  display_name: "Music Transcription"
+  short_description: "Transcribe music, arrange piano and check score playback"

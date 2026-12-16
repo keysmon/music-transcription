@@ -1,0 +1,7 @@
+# Solo piano
+
+- **Follow voices across the hands.** Trace the soprano and bass first, then sing or play each inner line through the chord changes. Check crossings, held common tones and quiet repeated notes. A change of staff need not break a musical line. Treat fingering and hand distribution as editorial choices unless the video establishes them.
+- **Separate pulse from performance timing.** Find the underlying beat across a ritardando. Keep readable note values and put the slowdown in the tempo map. Preserve a deliberately delayed melody over the bass. Check a spread chord against nearby repetitions before deciding how to mark it.
+- **Distinguish attack, key release and resonance.** A bass note can ring under pedal after the hand has moved. Listen for a fresh hammer attack before writing a repetition. Compare a dry render with a pedaled one and check whether the written spans are playable. Mark inferred pedal as approximate.
+- **Check rapid figures.** At reduced speed, trace each attack against the bass pattern and visible hand movement. Check suspected octave doublings for independent attacks. Compare the printed run with playback for merged or missing notes.
+- **For classical scores,** use independent voices, rests, ties, slurs, dynamics and articulation where supported. Omit chord symbols, lyrics and a replacement left-hand pattern unless requested. If an authorized reference score is available for review, compare it after the listening pass and document differences that may belong to this performance.
